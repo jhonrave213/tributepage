@@ -1,0 +1,65 @@
+/* General styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0f4f8;
+  color: #1b1b32;
+  text-align: center;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Title */
+#title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Image container */
+#img-div {
+  margin: 20px 0;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+#img-caption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Tribute info */
+#tribute-info {
+  margin: 20px 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Tribute link */
+#tribute-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #f1be32;
+  border-bottom: 2px solid #f1be32;
+}
+
+#tribute-link:hover {
+  color: #fff;
+  background-color: #f1be32;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
